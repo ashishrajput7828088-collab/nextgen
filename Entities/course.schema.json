@@ -1,0 +1,32 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "enum": [
+        "Python",
+        "JavaScript",
+        "C",
+        "C++",
+        "HTML/CSS"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "icon": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "total_levels": {
+      "type": "number",
+      "default": 50
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
